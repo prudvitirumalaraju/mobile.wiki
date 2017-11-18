@@ -29,3 +29,5 @@ Lets try a successful registration.
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%205/Documentation/4.JPG)
 
 ![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%205/Documentation/5.JPG)
+
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%205/Documentation/6.JPG)
