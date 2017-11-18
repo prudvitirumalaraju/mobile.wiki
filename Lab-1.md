@@ -6,7 +6,7 @@ Created an android application which has normal registration. The application ha
 
 This figure shows the login page.
 
-![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%204/android_login_page.png)
+![](https://github.com/prudvitirumalaraju/webprogramming-class/blob/master/LAB%204/Documentation/android_login_page.png)
 
 
 Lets try a failed registration.
